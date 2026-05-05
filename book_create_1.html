@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book List</title>
+    <!-- <link rel="stylesheet" href="https://matcha.mizu.sh/matcha.css"> -->
+</head>
+
+<body>
+
+    <h1>Welcome to BookShop!</h1>
+    <h3>Create Book</h3>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <!-- Title: <input type="text" name="title"> <br>
+        Author: <input type="text" name="author"> <br> -->
+
+
+        {{ form.as_div }}
+
+        <button type="submit">Create</button>
+    </form>
+
+</body>
+
+</html>
